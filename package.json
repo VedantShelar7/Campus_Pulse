@@ -1,0 +1,10 @@
+{
+  "name": "campus-pulse-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix CampusPulse run dev",
+    "dev:frontend": "npm --prefix CampusPulse run dev:frontend",
+    "build:frontend": "npm --prefix CampusPulse run build:frontend"
+  }
+}

@@ -1,0 +1,24 @@
+# Dependencies & Build Outputs
+node_modules/
+frontend/node_modules/
+CampusPulse/frontend/node_modules/
+dist/
+CampusPulse/frontend/dist/
+target/
+CampusPulse/backend/target/
+*.war
+*.jar
+*.class
+
+# Logs & OS Files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE & Local Config
+.idea/
+.vscode/
+*.iml
+.env
+.env.local
